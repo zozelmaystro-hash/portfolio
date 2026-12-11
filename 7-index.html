@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziad Elsayed — مونتاج وموشن جرافيك</title>
+<meta name="description" content="أعمال مونتاج وموشن جرافيك: ريلز إعلانية، إعلانات خدمة، وألعاب ويب.">
+<meta property="og:title" content="Ziad Elsayed — مونتاج وموشن جرافيك">
+<meta property="og:description" content="ريلز إعلانية وموشن جرافيك وألعاب ويب.">
+<meta property="og:image" content="2-thumb1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#080a0e; --panel:#10141b; --line:#1e2530;
+    --ink:#f2ece2; --dim:#8e99a8; --accent:#d9b483;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:Cairo,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{padding:26px 0 10px}
+  .top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .name{font-size:19px;font-weight:900;letter-spacing:.2px}
+  .name span{color:var(--dim);font-weight:400;font-size:14px}
+  .tag{font-size:13px;color:var(--dim)}
+  h1{font-size:clamp(26px,5vw,40px);font-weight:900;line-height:1.25;margin:26px 0 6px}
+  .sub{color:var(--dim);font-size:15px;margin-bottom:26px}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media (max-width:720px){ .grid{grid-template-columns:repeat(2,1fr);gap:10px} }
+
+  .card{
+    position:relative;display:block;border-radius:16px;overflow:hidden;
+    background:var(--panel);border:1px solid var(--line);
+    aspect-ratio:9/16;text-decoration:none;color:inherit;
+    transition:transform .18s ease,border-color .18s ease;
+  }
+  .card:hover,.card:focus-visible{transform:translateY(-3px);border-color:#33404f}
+  .card img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.02)}
+  .card .veil{
+    position:absolute;inset:0;
+    background:linear-gradient(to top,rgba(4,6,9,.92) 0%,rgba(4,6,9,.25) 42%,rgba(4,6,9,0) 70%);
+  }
+  .card .play{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:54px;height:54px;border-radius:50%;
+    background:rgba(8,10,14,.55);border:1.5px solid rgba(242,236,226,.75);
+    display:grid;place-items:center;backdrop-filter:blur(3px);
+  }
+  .card .play svg{width:20px;height:20px;fill:var(--ink);margin-right:-2px}
+  .card .meta{position:absolute;inset:auto 0 0 0;padding:14px}
+  .card .meta b{display:block;font-size:14.5px;font-weight:700;line-height:1.35}
+  .card .meta small{display:block;font-size:11.5px;color:#b9c3d0;margin-top:3px}
+  .card .badge{
+    position:absolute;top:10px;right:10px;font-size:10.5px;
+    background:rgba(8,10,14,.62);border:1px solid rgba(217,180,131,.45);
+    color:var(--accent);padding:3px 8px;border-radius:99px;backdrop-filter:blur(3px);
+  }
+
+  .games{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+  @media (max-width:720px){ .games{grid-template-columns:1fr} }
+  .game{
+    display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px;
+    background:var(--panel);border:1px solid var(--line);text-decoration:none;color:inherit;
+    transition:transform .18s ease,border-color .18s ease;
+  }
+  .game:hover,.game:focus-visible{transform:translateY(-3px);border-color:#33404f}
+  .game .ico{
+    width:62px;height:62px;border-radius:12px;flex:0 0 auto;object-fit:cover;
+    border:1px solid var(--line);background:#0b0f14;
+  }
+  .game b{display:block;font-size:15px}
+  .game small{display:block;color:var(--dim);font-size:12px;margin-top:2px}
+
+  section{margin-top:44px}
+  h2{font-size:13px;font-weight:700;color:var(--dim);letter-spacing:.4px;margin-bottom:14px}
+
+  .about{display:flex;gap:26px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;
+    border-top:1px solid var(--line);padding-top:26px;margin-top:48px}
+  .about p{max-width:520px;font-size:15px;color:#cfd6df}
+  .contact{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;
+    text-decoration:none;font-size:14px;font-weight:700;
+    background:var(--accent);color:#14100a;border:1px solid var(--accent);
+  }
+  .btn.ghost{background:transparent;color:var(--ink);border-color:#2b3441}
+  footer{color:#5f6b7a;font-size:12px;padding:34px 0 46px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="top">
+      <div class="name">Ziad Elsayed <span>— مونتاج وموشن جرافيك</span></div>
+      <div class="tag">ريلز · إعلانات · ألعاب ويب</div>
+    </div>
+  </header>
+
+  <main>
+    <h1>شغل مختار</h1>
+    <p class="sub">ريلز إعلانية، إعلانات خدمة، وشغل موشن جرافيك — كل حاجة هنا من تنفيذي.</p>
+
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/shorts/L1dvha_3Am0" target="_blank" rel="noopener">
+        <img src="2-thumb1.jpg" alt="ريل إعلاني لعطر شرقي" loading="eager" width="405" height="720">
+        <div class="veil"></div>
+        <div class="badge">إعلان تجريبي</div>
+        <div class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
+        <div class="meta">
+          <b>عطر شرقي — ريل إعلاني</b>
+          <small>موشن جرافيك · صوت · مونتاج · ٢٢ ثانية</small>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.youtube.com/shorts/uRhg-pe4AD8" target="_blank" rel="noopener">
+        <img src="3-thumb2.jpg" alt="ريل إعلاني لخدمة صيانة منزلية" loading="eager" width="405" height="720">
+        <div class="veil"></div>
+        <div class="badge">إعلان تجريبي</div>
+        <div class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
+        <div class="meta">
+          <b>خدمة صيانة منزلية — إعلان خدمة</b>
+          <small>موشن جرافيك · واجهة محاكاة · ٢٤ ثانية</small>
+        </div>
+      </a>
+
+      <a class="card" href="https://www.youtube.com/shorts/r-nCCAEW4WQ" target="_blank" rel="noopener">
+        <img src="4-thumb3.jpg" alt="ريل مونتاج وموشن جرافيك" loading="eager" width="405" height="720">
+        <div class="veil"></div>
+        <div class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
+        <div class="meta">
+          <b>ريل مونتاج وموشن جرافيك</b>
+          <small>مونتاج · تدرّج لوني · ١٠ ثواني</small>
+        </div>
+      </a>
+    </div>
+
+    <section>
+      <h2>ألعاب ويب</h2>
+      <div class="games">
+        <a class="game" href="https://zozelmaystro.itch.io/prism-path" target="_blank" rel="noopener">
+          <img class="ico" src="5-game1.png" alt="Prism Path" loading="lazy" width="62" height="62">
+          <span>
+            <b>Prism Path</b>
+            <small>لعبة ويب — تصميم وبرمجة · العب على itch.io</small>
+          </span>
+        </a>
+        <a class="game" href="https://zozelmaystro.itch.io/neon-drift" target="_blank" rel="noopener">
+          <img class="ico" src="6-game2.png" alt="Neon Drift" loading="lazy" width="62" height="62">
+          <span>
+            <b>Neon Drift</b>
+            <small>لعبة ويب — تصميم وبرمجة · العب على itch.io</small>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <div class="about">
+      <p>
+        بشتغل مونتاج وموشن جرافيك للريلز والإعلانات القصيرة: فكرة، سكريبت، تصميم صوت،
+        وتنفيذ كامل من أول الفريم لآخره. الشغل اللي فوق منفّذ بالكامل بواسطتي.
+      </p>
+      <div class="contact">
+        <a class="btn" href="https://wa.me/201068420329" target="_blank" rel="noopener">كلّمني على واتساب</a>
+        <a class="btn ghost" href="https://zozelmaystro.itch.io" target="_blank" rel="noopener">ألعابي على itch.io</a>
+      </div>
+    </div>
+
+    <footer>Ziad Elsayed — القاهرة · متاح للشغل عن بُعد</footer>
+  </main>
+</div>
+</body>
+</html>
